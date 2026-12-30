@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Campaigns · KGW</title>
+<link rel="stylesheet" href="site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="KGW home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M5 30 14 7 28 20 38 6M28 20 33 31" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="30" r="3.6"/><circle cx="14" cy="7" r="4"/><circle cx="28" cy="20" r="4"/><circle cx="38" cy="6" r="3.6"/><circle cx="33" cy="31" r="3.6"/></g></svg>KGW</a><nav aria-label="Main"><a href="news.html">News</a><a href="results.html">Results</a><a href="approaches.html">Failed approaches</a><a href="campaigns.html" aria-current="page">Campaigns</a><a href="papers.html">Papers</a><a class="library" href="archive.html">Archive</a></nav></header>
+<main id="main" class="campaigns"><article><p class="eyebrow">Project studies · December 2026</p><h1 id="campaigns">Campaigns</h1>
+<p>Two preprints from 14 December 2026 approach the same question from different directions. One changes what we observe in the forest. The other changes how likely a large forest is.</p>
+<p><a href="#three-vertices">Three vertices</a> · <a href="#one-scale">One scale</a> · <a href="#what-remains-open">What remains open</a></p>
+<h2 id="three-vertices">Three vertices</h2>
+<p><strong>14 December 2026 · Connectivity</strong></p>
+<p>Mark three vertices <em>a</em>, <em>b</em> and <em>c</em>. There are just five possibilities for the way a forest partitions them. The vertices can all be separate, exactly two can be together in any of three ways, or all three can be together.</p>
+<p>Write <em>D</em> for the total weight of the first case, <em>X</em>, <em>Y</em>, <em>Z</em> for the three ways to join exactly two, and <em>T</em> for the last case. The first paper establishes</p>
+<blockquote>
+<p>DT ≥ XY + XZ + YZ.</p>
+</blockquote>
+<p>The difference between the sides is the three-point excess. Compare two graphs with unit weights. In the star the three marked vertices are the leaves.</p>
+<table>
+<thead>
+<tr>
+<th>Graph</th>
+<th>D</th>
+<th>X, Y, Z</th>
+<th>T</th>
+<th>Excess</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Triangle</td>
+<td>1</td>
+<td>1, 1, 1</td>
+<td>3</td>
+<td>0</td>
+</tr>
+<tr>
+<td>Three-leaf star</td>
+<td>4</td>
+<td>1, 1, 1</td>
+<td>1</td>
+<td>1</td>
+</tr>
+</tbody>
+</table>
+<p>On the triangle, all three marks are together in each of the three spanning trees. On the star, they are together only when all three spokes are present. The empty forest and each single spoke leave the marks separate.</p>
+<p>Both graphs have strictly positive covariance for the events <em>a</em> ↔ <em>b</em> and <em>a</em> ↔ <em>c</em>. The excess distinguishes the graphs even though the signs agree. It is positive exactly when some connected component left after deleting the three marks has positive-weight connections to all three, using only positive edges to define the components.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=2">Theorem 1.3</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=3">Example 1.4 and Figure 1</a></p>
+<h3 id="from-connections-to-edges">From connections to edges</h3>
+<p>After contracting an edge, connection probabilities help control the chance of including a second edge. The paper obtains a uniform factor of 1 + ε, where ε is the unique positive solution of</p>
+<blockquote>
+<p>53ε + 13ε² + 7ε³ = 1.</p>
+</blockquote>
+<p>The resulting factor is approximately 1.018781. Later reports bring it closer to one. Can it reach one?</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=2">Connectivity · Theorem 1.2</a> · <a href="results.html#bounds">Compare the factors</a></p>
+<h2 id="one-scale">One scale</h2>
+<p><strong>14 December 2026 · Large fugacity</strong></p>
+<p>Keep the graph and its positive edge weights fixed. Multiply every weight by λ. A forest with <em>k</em> edges gains a factor of λ<sup>k</sup>, so larger forests become more likely relative to smaller ones as λ grows.</p>
+<p>On a connected graph the limiting law is a weighted spanning tree. Sometimes the limiting covariance is zero. Then the first nonzero term in the expansion matters.</p>
+<p>For two edges on a common cycle, the paper shows that the first such term is negative. The distance between their endpoint sets bounds how far one needs to look. A <a href="approaches.html#leading-terms">chain of pairs</a> attains that bound.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=1">Large fugacity · Theorems 1.1 and 1.2</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=4">Sharp examples</a></p>
+<h2 id="what-remains-open">What remains open</h2>
+<p>For each fixed graph and each fixed positive weight vector, sufficiently large λ works for every pair. The threshold may change when the graph changes.</p>
+<p>A second theorem explains the difficulty. Fix any minimum girth of at least three. Proving the sign for all simple, cubic, bipartite, 3-vertex-connected graphs of at least that girth at every common weight in a single unbounded set would settle the full weighted conjecture.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=3">Theorem 1.3</a> · <a href="results.html#reduction">Read the equivalence</a> · <a href="papers.html#project-preprints">Both preprints</a></p></article></main>
+<footer><span>KGW · Public edition 2.1.0</span><a href="index.html#the-conjecture">Conjecture</a><a href="papers.html">Sources</a><a href="#main">Back to top ↑</a></footer>
+</body></html>

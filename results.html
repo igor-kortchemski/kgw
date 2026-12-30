@@ -1,0 +1,146 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Results ledger · KGW</title>
+<link rel="stylesheet" href="site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="KGW home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M5 30 14 7 28 20 38 6M28 20 33 31" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="30" r="3.6"/><circle cx="14" cy="7" r="4"/><circle cx="28" cy="20" r="4"/><circle cx="38" cy="6" r="3.6"/><circle cx="33" cy="31" r="3.6"/></g></svg>KGW</a><nav aria-label="Main"><a href="news.html">News</a><a href="results.html" aria-current="page">Results</a><a href="approaches.html">Failed approaches</a><a href="campaigns.html">Campaigns</a><a href="papers.html">Papers</a><a class="library" href="archive.html">Archive</a></nav></header>
+<main id="main" class="results"><article><p class="eyebrow">Statements and scope · December 2026</p><h1 id="results-ledger">Results ledger</h1>
+<p class="archive-links"><a href="archive.html#claims">Browse all 1,656 claims</a> · <a href="archive.html#earlier">Earlier results</a> · <a href="guide.html">Reader’s guide</a></p>
+<p>How far does the evidence reach? These entries distinguish theorems for particular graphs, estimates for every graph and equivalent questions whose answers are still open.</p>
+<p><a href="#exact-cases">Exact cases</a> · <a href="#bounds">Bounds</a> · <a href="#connections">Connections</a> · <a href="#large-weights">Large weights</a> · <a href="#reduction">Reduction</a></p>
+<h2 id="the-sign-test">The sign test</h2>
+<p>Let <em>Z</em> be the sum of the weights of all spanning forests. Subscripts denote ordinary derivatives in the indicated labelled edge weights. For distinct edges <em>e</em> and <em>f</em>, define</p>
+<blockquote>
+<p>Δ<sub>ef</sub> = Z<sub>e</sub> Z<sub>f</sub> − Z Z<sub>ef</sub>.</p>
+</blockquote>
+<p>The inclusion covariance is −<em>w</em><sub>e</sub> <em>w</em><sub>f</sub> Δ<sub>ef</sub> / Z². At positive weights, KGW is equivalent to Δ<sub>ef</sub> ≥ 0. The polynomial inequality extends to zero weights by continuity.</p>
+<p><a rel="noreferrer" href="https://arxiv.org/pdf/0712.3507v3#page=6">Weighted formulation · Kahn and Neiman, Conjecture 10</a></p>
+<h2 id="exact-cases">Exact cases</h2>
+<h3 id="edges-in-different-blocks">Edges in different blocks</h3>
+<p><strong>Independence · Positive weights</strong></p>
+<p>Every cycle lies in a single block. Choosing a forest therefore amounts to making independent choices within the blocks. Edges in different blocks have zero covariance. For two marks in the same block, their covariance can be computed in that block alone.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=4">Large fugacity · Lemma 2.1</a></p>
+<h3 id="edges-meeting-at-one-vertex">Edges meeting at one vertex</h3>
+<p><strong>Nonpositive covariance · Arbitrary nonnegative weights</strong></p>
+<p>For two distinct labels sharing an endpoint the desired sign holds on every graph. Chen, Zhan, Wang and Tang obtain a stronger property for the whole star of edges incident to one vertex. Purbhoo gives a proof of the pair result. At positive weights on simple graphs, <a rel="noreferrer" href="https://research.luminaryoddities.org/LO-2026-0064">Schubr’s strictness criterion</a> gives strict negativity exactly when some simple cycle contains both marks.</p>
+<p><a rel="noreferrer" href="https://zenodo.org/records/23181238">Star theorem</a> · <a rel="noreferrer" href="https://arxiv.org/pdf/2612.21051v1#page=2">Purbhoo · Theorem 1.2</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=14">Connectivity · §4</a></p>
+<h3 id="series-parallel-graphs">Series-parallel graphs</h3>
+<p><strong>All pairs · Weighted forests</strong></p>
+<p>Erickson represents the difference as a sum of squares multiplied by nonnegative monomials. Each summand is nonnegative on the whole weight domain. The particular choice of terms has <a href="approaches.html#cycle-squares">a known obstruction on a different graph</a>.</p>
+<p><a rel="noreferrer" href="https://arxiv.org/pdf/1008.3660v3#page=2">Erickson · Theorem 1.2</a></p>
+<h3 id="complete-and-complete-bipartite-graphs">Complete and complete bipartite graphs</h3>
+<p><strong>Strict sign · Unit weights</strong></p>
+<p>For the uniform forest on a complete graph, any two distinct edges have negative covariance. The same holds for a complete bipartite graph when both sides have at least two vertices. These statements concern the uniform measure.</p>
+<p><a rel="noreferrer" href="https://arxiv.org/pdf/2609.26134v1#page=2">Gupta · Theorem 1.2</a> · <a rel="noreferrer" href="https://arxiv.org/pdf/2610.36749v1#page=2">Cao and Fu · Theorem 1.1</a></p>
+<h3 id="which-weighted-versions-are-known">Which weighted versions are known?</h3>
+<p><strong>Complete and complete bipartite graphs</strong></p>
+<p>A common positive weight gives a forest with <em>k</em> edges a weight proportional to <em>t</em><sup>k</sup>. Shmalo treats complete graphs at every <em>t</em> &gt; 0. Schubr also allows weights of the form <em>w</em><sub>ij</sub> = <em>t</em><sub>i</sub><em>t</em><sub>j</sub> on a complete graph, with each vertex parameter positive.</p>
+<p>On complete bipartite graphs with both parts of size at least two, Schubr gives an independent proof for every common positive weight and credits Chen, Zhan, Wang and Tang with the earlier result. A separate certificate covers every positive assignment of all sixteen weights on K₄,₄. A review extends the common-cycle strictness criterion to its minors.</p>
+<p><a rel="noreferrer" href="https://github.com/yspennstate/kn-forest-negative-correlation/blob/dec01450a934363ae03fb767c94648010009b67c/paper/forests_kn.tex#L65-L70">Shmalo</a> · <a rel="noreferrer" href="https://research.luminaryoddities.org/LO-2026-0160">Vertex products</a> · <a rel="noreferrer" href="https://research.luminaryoddities.org/LO-2026-0161/v/2">Common bipartite weight</a> · <a rel="noreferrer" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/533">K₄,₄</a> · <a rel="noreferrer" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/1716">Minor criterion</a></p>
+<h3 id="wheels">Wheels</h3>
+<p><strong>Strict sign · Independent positive weights</strong></p>
+<p>A rim cycle and a hub joined to every rim vertex form a wheel. Pei reports strict negativity for every pair, including a spoke and a nonincident rim edge. A separate analysis fixes the rim weights and optimizes the Rayleigh difference over the spoke weights.</p>
+<p><a rel="noreferrer" href="https://peabrane.github.io/files/weighted-wheel-forests.html">Pei · Weighted wheels</a> · <a rel="noreferrer" href="https://github.com/OpenRSI-Foundation/physics-commons/issues/150">Rayleigh bounds</a> · <a rel="noreferrer" href="https://www.sciencedirect.com/science/article/abs/pii/S016771522600324X">Bado · Uniform wheels</a></p>
+<h3 id="three-edge-cuts">Three-edge cuts</h3>
+<p><strong>Nonpositive covariance · Two edges of one cut</strong></p>
+<p>In a finite simple graph, suppose exactly three edges go from one side of a vertex partition to the other. The 30 December note reports the sign for any two of those edges with nonnegative weights. When both marks have positive weight, strictness is equivalent to their lying on a common cycle in the positive support. The argument combines a written decomposition with Lean checks of the cut algebra.</p>
+<p><a rel="noreferrer" href="https://github.com/ElonSG/L4H-20261230-020830-42BC-UniformForestPairwiseEdgeNegativeCorrelation/blob/640a56d0a90c3e3f4080ec0f3307ec7f354ee00e/docs/research/forest-reductions/ThreeEdgeCut.md">Three-edge cut</a> · <a href="news.html#three-edges-give-a-theorem-four-give-a-reduction">Four-edge reduction</a></p>
+<h3 id="a-block-on-at-most-nine-vertices">A block on at most nine vertices</h3>
+<p><strong>All pairs in the block · Nonnegative weights</strong></p>
+<p>Bado gives a lower bound for Δ using cycles through the marked edges when their common block has at most nine vertices. At positive weights, the sign is strict if a cycle contains both marks.</p>
+<p><a rel="noreferrer" href="https://github.com/Hokma-edtech/correlation-negative-conjecture/blob/fe2fa5f17aab40e574c6bcdd9bc34e37cec9451d/CycleBounds.tex#L121-L146">Bado · Cycle bounds, Theorem 1.2</a></p>
+<h3 id="four-vertices-covering-every-edge">Four vertices covering every edge</h3>
+<p><strong>All pairs · Nonnegative weights</strong></p>
+<p>Bolívar Centeno reports the inequality whenever a set of at most four vertices touches every edge. The graph may have arbitrarily many other vertices.</p>
+<p><a rel="noreferrer" href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/vertex-cover-of-size-four/README.md">Vertex cover · Theorem 1</a></p>
+<h3 id="stars-and-triangles">Stars and triangles</h3>
+<p><strong>A test for one disjoint pair · Nonnegative weights</strong></p>
+<p>Delete the four endpoints of the marks. Inspect only the remaining components that were adjacent to all four endpoints. If each is a star, a single vertex or a triangle, the inequality holds for the chosen pair. The other components are unrestricted.</p>
+<p><a rel="noreferrer" href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/stars-and-triangles/README.md">Bolívar Centeno · Statement and verification</a></p>
+<h3 id="large-graphs-with-many-common-neighbours">Large graphs with many common neighbours</h3>
+<p><strong>All pairs · Positive weights in a fixed interval</strong></p>
+<p>Fix δ &gt; 0 and two constants 0 &lt; <em>m</em> ≤ <em>M</em>. Bolívar Centeno reports strict negativity for all pairs at weights in [<em>m</em>, <em>M</em>] on sufficiently large graphs where every two vertices have at least δ<em>n</em> common neighbours. The threshold may depend on all three constants.</p>
+<p><a rel="noreferrer" href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/dense-and-random-graphs/README.md">Dense and random graph statements</a></p>
+<h2 id="bounds">Bounds</h2>
+<h3 id="joint-inclusion-on-every-graph">Joint inclusion on every graph</h3>
+<p><strong>Upper bounds · The target is 1</strong></p>
+<p>How large a constant <em>C</em> suffices in <em>p</em><sub>ef</sub> ≤ <em>C p</em><sub>e</sub> <em>p</em><sub>f</sub>? A value above one limits the size of a possible violation. It leaves open whether any violation exists.</p>
+<table>
+<thead>
+<tr>
+<th>Factor</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>4/3</td>
+<td><a rel="noreferrer" href="https://arxiv.org/pdf/2611.05228v1#page=32">Leake and Li · Theorem 27</a></td>
+</tr>
+<tr>
+<td>9/8</td>
+<td><a rel="noreferrer" href="https://hexagonmath.org/2612.02026v1">Basdekis · Announcement credited in the connectivity paper</a></td>
+</tr>
+<tr>
+<td>1.018780536…</td>
+<td><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=2">Connectivity · Theorem 1.2</a></td>
+</tr>
+<tr>
+<td>76/75</td>
+<td><a rel="noreferrer" href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/forest-edge-bound-76-75/README.md">Bolívar Centeno · First certificate</a></td>
+</tr>
+<tr>
+<td>81/80</td>
+<td><a rel="noreferrer" href="https://github.com/Hokma-edtech/correlation-negative-conjecture/blob/fe2fa5f17aab40e574c6bcdd9bc34e37cec9451d/ForestCorrelations.tex#L203-L447">Bado · §§2–3</a></td>
+</tr>
+<tr>
+<td>1.011243021</td>
+<td><a rel="noreferrer" href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/forest-edge-bound-1-011243/note.tex#L42-L60">Bolívar Centeno · 28 December, Theorem 1.1</a></td>
+</tr>
+</tbody>
+</table>
+<p>The last entry covers nonnegative weights. The author reports a Lean proof and an exact certificate using 7,253 boxes. The <a rel="noreferrer" href="https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/forest-edge-bound-1-011243/README.md">verification record</a> says the argument had received no human expert review at that revision.</p>
+<h2 id="connections">Connections</h2>
+<h3 id="two-connections-with-a-shared-vertex">Two connections with a shared vertex</h3>
+<p><strong>Nonnegative covariance · Nonnegative weights</strong></p>
+<p>Write <em>a</em> ↔ <em>b</em> when the two vertices are in the same tree. The events <em>a</em> ↔ <em>b</em> and <em>a</em> ↔ <em>c</em> have nonnegative covariance. For three distinct vertices, the covariance is positive exactly when deleting <em>a</em> leaves <em>b</em> and <em>c</em> in a common positive-weight component with a positive-weight edge back to <em>a</em>.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=2">Connectivity · Theorem 1.1</a> · <a href="campaigns.html#three-vertices">A worked example</a></p>
+<h3 id="pairing-four-vertices">Pairing four vertices</h3>
+<p><strong>Conditional result · Four distinct vertices</strong></p>
+<p>Suppose no tree meets both {a,b} and {c,d}. Under this conditioning, the events <em>a</em> ↔ <em>b</em> and <em>c</em> ↔ <em>d</em> have nonpositive covariance. Under the different condition that <em>d</em> stays separate from <em>a,b,c</em>, the events <em>a</em> ↔ <em>b</em> and <em>a</em> ↔ <em>c</em> retain nonnegative covariance.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=3">Connectivity · Theorem 1.5</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02026v1#page=10">General terminal partitions · Theorem 3.1</a></p>
+<h3 id="four-vertices-without-conditioning">Four vertices without conditioning</h3>
+<p><strong>Nonnegative connection covariance · Restricted classes</strong></p>
+<p>Write <em>A</em> for <em>a</em> ↔ <em>b</em> and <em>B</em> for <em>c</em> ↔ <em>d</em>. The numerator of their covariance is the total forest weight squared times Cov(<em>A</em>, <em>B</em>). Schubr reports that every coefficient is nonnegative when a cover of at most five vertices meets every edge. The marks may lie outside the cover.</p>
+<p>Ma allows a cover of size six when it contains all four distinct marks. Kuang instead allows an arbitrary weighted interior with specified symmetries in the contacts. This last result concerns the evaluated covariance. All three compare connections in the original forest law. The preceding conditional comparison uses a different law.</p>
+<p><a rel="noreferrer" href="https://research.luminaryoddities.org/LO-2026-0651">Five vertices</a> · <a rel="noreferrer" href="https://github.com/yuema137/physics-commons-tasks/blob/656b14ecb0bf9e779d27883edd829bdef85409bf/results/pc-090514-six-cover/PC-90514-r1-v1.md">Six vertices including the marks</a> · <a rel="noreferrer" href="https://github.com/fykuang02/open-problem/blob/af23562a8d8925de34070d603ad912587d5a7231/problems/PC-90514/README.md">Paired contacts</a></p>
+<h3 id="electrical-resistance">Electrical resistance</h3>
+<p><strong>Upper bound · A single connection</strong></p>
+<p>Treat the nonnegative edge weights as electrical conductances. Pei bounds the probability that two distinct vertices share a tree by 1/(1 + <em>R</em>), with <em>R</em> their effective resistance. This controls the probability at a given weight profile. Monotonicity under a change of weight is a separate question.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/2612.05727v1">Pei · Theorem 1.1</a></p>
+<h2 id="large-weights">Large weights</h2>
+<h3 id="a-threshold-for-every-pair">A threshold for every pair</h3>
+<p><strong>Exact sign · Fixed graph and positive weight ratios</strong></p>
+<p>Multiply all weights by the same positive number λ. For each fixed graph and initial weight vector there is a finite threshold above which the inequality holds for all pairs. It is strict exactly when some simple cycle contains both marks. With no common cycle the two events are independent for every λ.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=1">Large fugacity · Theorem 1.1</a> · <a href="campaigns.html#one-scale">How the scaling works</a></p>
+<h3 id="the-first-nonzero-term">The first nonzero term</h3>
+<p><strong>Sharp bound · Pairs on a common cycle</strong></p>
+<p>The covariance has leading term −<em>c</em> λ<sup>−m</sup> with <em>c</em> positive and <em>m</em> a nonnegative integer. The exponent is at most the graph distance between the endpoint sets. In a common block with <em>n</em> vertices, that distance is at most ⌊<em>n</em>/2⌋ − 1. Both bounds can be equalities even with unit initial weights.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=2">Theorem 1.2</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=4">Sharp examples</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=12">Recursion and threshold</a></p>
+<h3 id="when-the-order-at-infinity-controls-every-scale">When the order at infinity controls every scale</h3>
+<p><strong>All positive scales · A size condition</strong></p>
+<p>Let <em>n</em> count vertices of the common block and <em>m</em> be the exponent in the preceding expansion. Bado reports the sign at every positive scale when <em>n</em> ≤ 2<em>m</em> + 6. This gives a size restriction on any possible violation.</p>
+<p><a rel="noreferrer" href="https://github.com/Hokma-edtech/correlation-negative-conjecture/blob/fe2fa5f17aab40e574c6bcdd9bc34e37cec9451d/HighFugacity.tex">Bado · Layered networks, Theorem 1.3</a></p>
+<h2 id="reduction">Reduction</h2>
+<h3 id="one-class-of-cubic-graphs">One class of cubic graphs</h3>
+<p><strong>Proved equivalence · Open sign question</strong></p>
+<p>Fix any integer <em>g</em> ≥ 3 and any unbounded set of positive common weights. The full conjecture is equivalent to the following requirement. On every simple cubic bipartite 3-vertex-connected graph of girth at least <em>g</em>, all distinct edge pairs must have nonpositive covariance at <strong>every</strong> common weight in the chosen set.</p>
+<p>The <a href="#large-weights">large-weight theorem</a> lets the threshold depend on the graph. That dependence is exactly why the two results together leave KGW open.</p>
+<p><a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=3">Large fugacity · Theorem 1.3</a> · <a rel="noreferrer" href="https://hexagonmath.org/pdf/2612.02155v1#page=13">Proof in §6</a></p></article></main>
+<footer><span>KGW · Public edition 2.1.0</span><a href="index.html#the-conjecture">Conjecture</a><a href="papers.html">Sources</a><a href="#main">Back to top ↑</a></footer>
+</body></html>

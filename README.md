@@ -1,0 +1,40 @@
+# KGW · Random spanning forests
+
+**The weighted Kahn–Grimmett–Winkler conjecture is open.** If one edge belongs to a random spanning forest, can a second edge become more likely?
+
+[Read the illustrated introduction](index.html) · [News](news.md) · [Results](results.md) · [Failed approaches](approaches.md) · [Campaigns](campaigns.md) · [Papers](papers.md)
+
+## Literature through 30 December 2026
+
+[Browse the 40 dated updates](news.md) or [compare the reported bounds](results.md#bounds). News distinguishes recent submissions, revised manuscripts and formalizations of earlier work.
+
+## Search the project archive
+
+[Open all 3,725 records](archive.html) · [Reader’s guide](guide.html) · [Numbered claims](archive.html#claims) · [Failed approaches](archive.html#exclusions) · [Earlier results and corrections](archive.html#earlier)
+
+The archive includes research summaries, open questions and later corrections. Some records overlap. Earlier status labels may have changed. The numbers count entries, not theorems. Search and filters run locally. Without JavaScript, each entry can still be opened on the same page.
+
+## A triangle in seven forests
+
+Give the three edges of a triangle equal weight one. Its forests are the empty set, the three single edges and the three pairs. A chosen edge *f* appears in three of the seven forests. Of the three forests that contain a different edge *e*, only one contains *f*. Conditioning lowers the probability from **3/7** to **1/3**.
+
+## The conjecture
+
+Take a finite loopless multigraph. Give each labelled edge its own positive weight. A forest is any acyclic edge set on the full vertex set, including isolated vertices. The empty forest counts. Trees have no distinguished root. A pair of parallel edges forms a cycle of length two.
+
+Give a forest weight equal to the product of its edge weights, then divide by the sum of these products over all forests. Write *p*<sub>e</sub> for the probability of including *e* and *p*<sub>ef</sub> for the probability of including both *e* and *f*. The conjecture says that for every distinct pair,
+
+> *p*<sub>ef</sub> ≤ *p*<sub>e</sub> *p*<sub>f</sub>.
+
+The inequality allows equality. On an acyclic graph the choices of distinct edges are independent. See [the precise polynomial form](results.md#the-sign-test) and [the original formulations](papers.md#origins).
+
+## Two starting points
+
+- [Connections between vertices](https://hexagonmath.org/2612.02026v1) can reinforce each other. The same paper uses that structure to bound the joint inclusion of two edges.
+- [Scaling all weights together](https://hexagonmath.org/2612.02155v1) gives the exact sign above a threshold that can depend on the graph and on the initial weights.
+
+## Reading this edition
+
+This edition covers the project records through 30 December 2026. The selected articles link to public sources. The archive includes research that has yet to appear in a paper. For local reading, extract the complete ZIP and open **index.html**. The articles work offline. Following references to papers and repositories requires a connection.
+
+The two project preprints credit Astra, Claude and Carbon, directed by Igor Kortchemski. See [Papers](papers.md) for publication records, licences and formalizations.

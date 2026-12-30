@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>Reader’s guide · KGW</title>
+<link rel="stylesheet" href="site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="KGW home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M5 30 14 7 28 20 38 6M28 20 33 31" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="30" r="3.6"/><circle cx="14" cy="7" r="4"/><circle cx="28" cy="20" r="4"/><circle cx="38" cy="6" r="3.6"/><circle cx="33" cy="31" r="3.6"/></g></svg>KGW</a><nav aria-label="Main"><a href="news.html">News</a><a href="results.html">Results</a><a href="approaches.html">Failed approaches</a><a href="campaigns.html">Campaigns</a><a href="papers.html">Papers</a><a class="library" href="archive.html">Archive</a></nav></header>
+<main id="main" class="guide"><article><p class="eyebrow">Project results · Reader’s guide</p><h1>A path through the archive</h1>
+<p>Start with three places where the conjecture holds, then see what a failure would imply and why some tempting proofs fall short.</p>
+<p><a href="archive.html">Search the archive →</a></p><h2>How to read the claims</h2>
+<p>Choose an unrooted forest on all vertices with probability proportional to the product of its edge weights. Allow isolated vertices and the empty forest. All weights are positive. Edges have distinct labels, even when parallel, and there are no loops.</p>
+<p>Write <i>Z</i> for the sum of those products. For distinct marks <i>e</i> and <i>f</i> the desired inequality is</p>
+<blockquote><p>Δ<sub>ef</sub> = (∂<sub>e</sub>Z)(∂<sub>f</sub>Z) − Z ∂<sub>e</sub>∂<sub>f</sub>Z ≥ 0.</p></blockquote>
+<p>The derivatives are with respect to the individual labelled weights. A negative value would give a positive covariance of the two inclusion indicators.</p>
+<h2>Three ways to limit the graph</h2>
+<p><strong>Count the edges.</strong> The recorded result covers every marked pair on a graph with <a href="archive.html#C-1604">at most 18 edge labels</a>. Count both marks and each parallel edge separately.</p>
+<p><strong>Count independent cycles.</strong> Another result allows many more edges. If both marks lie in the same connected component with <i>m</i> edges and <i>n</i> vertices, the bound is <a href="archive.html#C-1597">m − n + 1 ≤ 7</a>. Marks in different components are independent.</p>
+<p><strong>Look near one mark.</strong> For four distinct endpoints, delete the endpoints of one mark. If the block containing the other mark has <a href="archive.html#C-1577">at most seven vertices</a>, the comparison holds for this pair. Either order suffices. Other blocks may be arbitrarily large.</p>
+<h2>What would failure imply?</h2>
+<p><a href="archive.html#C-1512">A reduction to regular graphs</a> says a strict failure would persist along a sequence of connected simple 4-regular bipartite graphs with unit weights. Both the shortest cycle length and the distance between marks tend to infinity. The positive covariance would stay bounded away from zero.</p>
+<p>In that setting, <a href="archive.html#C-1525">4/7 of the vertices</a> lie in large trees in the limit. First take the girth to infinity, then send the tree size threshold to infinity. Whether the two largest trees contain all that mass is an <a href="archive.html#C-1526">additional condition</a>.</p>
+<p><a href="archive.html#C-0802">An equivalent counting question</a> asks for a connected simple bipartite graph with two distinct nonadjacent vertices and unit weights. Split its forests according to whether the two vertices are connected. Could the two classes have both equal counts and equal total numbers of edges summed over their forests?</p>
+<h2>Two small traps</h2>
+<p><strong>A negative coefficient.</strong> Mark opposite edges 01 and 23 of the complete graph on four vertices. Write x, y, z, t for the weights of 02, 03, 12, 13 in order. The gap is</p>
+<blockquote><p>xt(1 + x + t) + yz(1 + y + z) + (xt − yz)².</p></blockquote>
+<p>The coefficient of xyzt is −2. Yet the expression stays positive and equals 6 at unit weights. <a href="archive.html#E-0014">Exclusion 14</a> distinguishes this test from a different inequality on partitions.</p>
+<p><strong>The wrong distribution.</strong> Draw a uniform forest of a triangle. If vertices 0 and 1 are connected, delete a uniformly chosen edge of their path. Otherwise leave the forest alone. The three possible separating forests get probabilities 2/7, 5/14 and 5/14. A uniform draw would give 1/3 to each. <a href="archive.html#E-0009">Exclusion 9</a> explains the limitation.</p>
+<h2>Read the corrections first</h2>
+<ul>
+<li><a href="archive.html#C-0531">Star elimination</a> preserves a glued partition function. The stronger claim about raw partitions fails.</li>
+<li><a href="archive.html#C-0808">The four-spoke construction</a> overturns two proposed upper bounds. See <a href="archive.html#E-0708">the corrected construction</a> before using the earlier estimates.</li>
+<li><a href="archive.html#C-1142">The forest Laplacian</a> has a single-pair identity. The more general increasing concave order remains conjectural here.</li>
+</ul>
+
+<h2>What the labels mean</h2>
+<p>Claim numbers start with C. They include proved results, candidates, computations, reductions and open questions. An implication may be proved while its premise remains open. A numerical test covers its stated inputs.</p>
+<p>Exclusions start with E. They describe the scope of a failed or incomplete argument. Entries starting with H collect earlier results and separate corrections, including material that overlaps the numbered claims.</p>
+<p>The archive contains edited mathematical summaries of project records, including work that has yet to appear in a paper. The status labels reflect the original assessments. They have not all undergone independent review. Some entries retain TeX or refer to equations and local notation from longer arguments. Consult the complete argument before relying on an entry.</p>
+<p><a href="papers.html">Published references and preprints</a> · <a href="archive.html">All project records</a></p></article></main>
+<footer><span>KGW · Public edition 2.1.0</span><a href="index.html#the-conjecture">Conjecture</a><a href="papers.html">Sources</a><a href="#main">Back to top ↑</a></footer>
+</body></html>
