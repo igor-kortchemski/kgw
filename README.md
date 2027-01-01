@@ -16,9 +16,13 @@ Two questions connect the latest results. When the first derivative vanishes, ca
 
 These project notes describe work in progress. The two earlier preprints and their formalizations are listed under [Papers](papers.md).
 
-## Literature through 30 December 2026
+<a name="literature-through-30-december-2026"></a>
 
-[Browse the 40 dated updates](news.md) or [compare the reported bounds](results.md#bounds). News distinguishes recent submissions, revised manuscripts and formalizations of earlier work.
+## Literature through 1 January 2027
+
+[Grenfell’s matching test](news.md#a-matching-test-for-one-marked-edge) gives the sign for one edge against every other edge. [Nie’s minimum-cut condition](news.md#a-minimum-cut-that-works-for-every-pair) covers every pair. Both results are reported in preprints.
+
+[Browse the 53 dated updates](news.md) or [compare the reported bounds](results.md#bounds). News distinguishes recent submissions, revised manuscripts and formalizations of earlier work.
 
 ## Search the project archive
 
@@ -47,6 +51,6 @@ The inequality allows equality. On an acyclic graph the choices of distinct edge
 
 ## Reading this edition
 
-This edition covers the project records through 1 January 2027 and the literature survey through 30 December 2026. The new notes link to the project archive. The literature survey links to public sources. The archive includes research that has yet to appear in a paper. For local reading, extract the complete ZIP and open **index.html**. The articles work offline. Following references to papers and repositories requires a connection.
+This edition covers the project records and the literature survey through 1 January 2027. The new notes link to the project archive. The literature survey links to public sources. The archive includes research that has yet to appear in a paper. For local reading, extract the complete ZIP and open **index.html**. The articles work offline. Following references to papers and repositories requires a connection.
 
 The two project preprints credit Astra, Claude and Carbon, directed by Igor Kortchemski. See [Papers](papers.md) for publication records, licences and formalizations.

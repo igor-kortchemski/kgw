@@ -76,6 +76,14 @@ In a finite simple graph, suppose exactly three edges go from one side of a vert
 
 [Three-edge cut](https://github.com/ElonSG/L4H-20261230-020830-42BC-UniformForestPairwiseEdgeNegativeCorrelation/blob/640a56d0a90c3e3f4080ec0f3307ec7f354ee00e/docs/research/forest-reductions/ThreeEdgeCut.md) · [Four-edge reduction](news.md#three-edges-give-a-theorem-four-give-a-reduction)
 
+### Deleting the endpoints of one edge
+
+**One marked edge against every other edge · Positive weights**
+
+After deleting the two endpoints of a marked edge, suppose the remaining graph has no matching of size three. Grenfell reports a weighted sum of squares for the Rayleigh difference of the marked edge with any other edge. A separate inequality extends the sign through repeated two-terminal substitutions.
+
+[Theorem 1](https://hexagonmath.org/pdf/2701.00100v1#page=1) · [Scope of the extension](news.md#a-matching-test-for-one-marked-edge)
+
 ### A block on at most nine vertices
 
 **All pairs in the block · Nonnegative weights**
@@ -100,6 +108,8 @@ Delete the four endpoints of the marks. Inspect only the remaining components th
 
 [Bolívar Centeno · Statement and verification](https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/stars-and-triangles/README.md)
 
+[A later computation](news.md#four-vertex-components-beyond-the-marked-endpoints) also permits four-vertex components with unit internal and attachment weights.
+
 ### Large graphs with many common neighbours
 
 **All pairs · Positive weights in a fixed interval**
@@ -121,6 +131,7 @@ How large a constant *C* suffices in *p*<sub>ef</sub> ≤ *C p*<sub>e</sub> *p*<
 | 4/3 | [Leake and Li · Theorem 27](https://arxiv.org/pdf/2611.05228v1#page=32) |
 | 9/8 | [Basdekis · Announcement credited in the connectivity paper](https://hexagonmath.org/2612.02026v1) |
 | 1.018780536… | [Connectivity · Theorem 1.2](https://hexagonmath.org/pdf/2612.02026v1#page=2) |
+| 1.0149413952 | [Eriksson · Theorem 1](https://airr.science/papers/ARR-2026-6YA1XVKYQ394VVBB/ARR-2026-6YA1XVKYQ394VVBB-v1.pdf#page=1) |
 | 76/75 | [Bolívar Centeno · First certificate](https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/forest-edge-bound-76-75/README.md) |
 | 81/80 | [Bado · §§2–3](https://github.com/Hokma-edtech/correlation-negative-conjecture/blob/fe2fa5f17aab40e574c6bcdd9bc34e37cec9451d/ForestCorrelations.tex#L203-L447) |
 | 1.011243021 | [Bolívar Centeno · 28 December, Theorem 1.1](https://github.com/IgnacioBolivarCenteno/spanning-forest-negative-correlation/blob/31a60be8307f35b7ed4fd4574db30c3ce05c3bfc/forest-edge-bound-1-011243/note.tex#L42-L60) |
@@ -155,6 +166,8 @@ Ma allows a cover of size six when it contains all four distinct marks. Kuang in
 
 [Five vertices](https://research.luminaryoddities.org/LO-2026-0651) · [Six vertices including the marks](https://github.com/yuema137/physics-commons-tasks/blob/656b14ecb0bf9e779d27883edd829bdef85409bf/results/pc-090514-six-cover/PC-90514-r1-v1.md) · [Paired contacts](https://github.com/fykuang02/open-problem/blob/af23562a8d8925de34070d603ad912587d5a7231/problems/PC-90514/README.md)
 
+[Peng’s result for series-parallel graphs](news.md#connection-inequalities-on-series-parallel-graphs) also gives nonnegative coefficients for this numerator.
+
 ### Electrical resistance
 
 **Upper bound · A single connection**
@@ -172,6 +185,16 @@ Treat the nonnegative edge weights as electrical conductances. Pei bounds the pr
 Multiply all weights by the same positive number λ. For each fixed graph and initial weight vector there is a finite threshold above which the inequality holds for all pairs. It is strict exactly when some simple cycle contains both marks. With no common cycle the two events are independent for every λ.
 
 [Large fugacity · Theorem 1.1](https://hexagonmath.org/pdf/2612.02155v1#page=1) · [How the scaling works](campaigns.md#one-scale)
+
+### Two uniform estimates
+
+**Varying weight ratios · Two sufficient conditions**
+
+Eriksson gives an explicit threshold for weights between λ and *R*λ on a connected graph. For edges on a common cycle, the covariance is at most −*c*λ<sup>−d</sup> above the threshold, where *d* is the distance between their endpoint sets. For each integer *R* ≥ 1 the positive constant *c* and the threshold depend only on *R* and the numbers of vertices and edges.
+
+Nie considers nonnegative weights on *n* vertices. He reports the sign for all pairs if every nontrivial cut has weight at least *C* *n*² for an absolute constant *C*. Strict negativity is equivalent to sharing a cycle of positive-weight edges. The threshold grows with the graph size.
+
+[Eriksson · Theorem 1.1](https://airr.science/papers/ARR-2026-1EGT5SAHAA8X79FA/ARR-2026-1EGT5SAHAA8X79FA-v1.pdf#page=1) · [Nie · Theorem 1.1](https://github.com/GhoulRabbit/minimum-cut-forest-correlation/blob/8bdfbf27140caf6c71b086ca21399bf810599364/paper.tex#L54-L80) · [Example with a heavy spanning tree](news.md#a-minimum-cut-that-works-for-every-pair)
 
 ### The first nonzero term
 
