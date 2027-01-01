@@ -1,5 +1,19 @@
 # Campaigns
 
+## Research notes for 1 January 2027
+
+Two questions connect the latest results. When the first derivative vanishes, can a graph tell us which derivative to try next? When a variance bound holds for every score, what does it tell us about two distinct edges?
+
+- [How many derivatives before the sign appears?](order.md) Find the exact order by grouping vertices. [Check a six-vertex example](examples.md).
+- [What would a counterexample look like?](cuts.md) A rank-one cut in a smallest failure needs at least three contacts on each side and at least four on one.
+- [From random components to electrical currents](components.md) A one-edge graph explains the sharp factor two. A triangle shows how cycle periods control fluctuations in energy.
+
+[Browse 21 claims and 14 exclusions](records.md) · [Review status](records.md#january-research-records)
+
+These project notes describe work in progress. The two earlier preprints and their formalizations are listed under [Papers](papers.md).
+
+## The December preprints
+
 Two preprints from 14 December 2026 approach the same question from different directions. One changes what we observe in the forest. The other changes how likely a large forest is.
 
 [Three vertices](#three-vertices) · [One scale](#one-scale) · [What remains open](#what-remains-open)

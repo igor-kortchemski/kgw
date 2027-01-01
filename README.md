@@ -4,13 +4,25 @@
 
 [Read the illustrated introduction](index.html) · [News](news.md) · [Results](results.md) · [Failed approaches](approaches.md) · [Campaigns](campaigns.md) · [Papers](papers.md)
 
+## Research notes for 1 January 2027
+
+Two questions connect the latest results. When the first derivative vanishes, can a graph tell us which derivative to try next? When a variance bound holds for every score, what does it tell us about two distinct edges?
+
+- [How many derivatives before the sign appears?](order.md) Find the exact order by grouping vertices. [Check a six-vertex example](examples.md).
+- [What would a counterexample look like?](cuts.md) A rank-one cut in a smallest failure needs at least three contacts on each side and at least four on one.
+- [From random components to electrical currents](components.md) A one-edge graph explains the sharp factor two. A triangle shows how cycle periods control fluctuations in energy.
+
+[Browse 21 claims and 14 exclusions](records.md) · [Review status](records.md#january-research-records)
+
+These project notes describe work in progress. The two earlier preprints and their formalizations are listed under [Papers](papers.md).
+
 ## Literature through 30 December 2026
 
 [Browse the 40 dated updates](news.md) or [compare the reported bounds](results.md#bounds). News distinguishes recent submissions, revised manuscripts and formalizations of earlier work.
 
 ## Search the project archive
 
-[Open all 3,725 records](archive.html) · [Reader’s guide](guide.html) · [Numbered claims](archive.html#claims) · [Failed approaches](archive.html#exclusions) · [Earlier results and corrections](archive.html#earlier)
+[Open all 3,760 records](archive.html) · [Reader’s guide](guide.html) · [Numbered claims](archive.html#claims) · [Failed approaches](archive.html#exclusions) · [Earlier results and corrections](archive.html#earlier)
 
 The archive includes research summaries, open questions and later corrections. Some records overlap. Earlier status labels may have changed. The numbers count entries, not theorems. Search and filters run locally. Without JavaScript, each entry can still be opened on the same page.
 
@@ -35,6 +47,6 @@ The inequality allows equality. On an acyclic graph the choices of distinct edge
 
 ## Reading this edition
 
-This edition covers the project records through 30 December 2026. The selected articles link to public sources. The archive includes research that has yet to appear in a paper. For local reading, extract the complete ZIP and open **index.html**. The articles work offline. Following references to papers and repositories requires a connection.
+This edition covers the project records through 1 January 2027 and the literature survey through 30 December 2026. The new notes link to the project archive. The literature survey links to public sources. The archive includes research that has yet to appear in a paper. For local reading, extract the complete ZIP and open **index.html**. The articles work offline. Following references to papers and repositories requires a connection.
 
 The two project preprints credit Astra, Claude and Carbon, directed by Igor Kortchemski. See [Papers](papers.md) for publication records, licences and formalizations.

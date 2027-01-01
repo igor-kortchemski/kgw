@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>What would a counterexample look like? · KGW</title>
+<link rel="stylesheet" href="site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="KGW home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M5 30 14 7 28 20 38 6M28 20 33 31" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="30" r="3.6"/><circle cx="14" cy="7" r="4"/><circle cx="28" cy="20" r="4"/><circle cx="38" cy="6" r="3.6"/><circle cx="33" cy="31" r="3.6"/></g></svg>KGW</a><nav aria-label="Main"><a href="news.html">News</a><a href="results.html">Results</a><a href="approaches.html">Failed approaches</a><a href="campaigns.html" aria-current="page">Campaigns</a><a href="papers.html">Papers</a><a class="library" href="archive.html">Archive</a></nav></header>
+<main id="main" class="campaigns"><article class="campaign-table"><p class="eyebrow">Project notes · January 2027</p><h1 id="what-would-a-counterexample-look-like">What would a counterexample look like?</h1>
+<p>Imagine a graph that violates weighted KGW and uses as few vertices as possible. A cut with proportional rows would then have to meet the graph in a surprisingly specific way.</p>
+<p class="byline"><strong>1 January 2027 · Project research note · Reviewed necessary conditions</strong></p>
+<h2 id="a-cut-between-the-marks">A cut between the marks</h2>
+<p>Remove the two marked labels. Place the ends of <em>e</em> on side A and the ends of <em>f</em> on side B. Suppose the total weight joining vertex i of A to vertex j of B factors as uᵢvⱼ with nonnegative factors. At least one edge crosses. This is a rank-one cut. A <strong>contact</strong> is a vertex incident to a positive-weight crossing edge. Each internal graph can be arbitrary.</p>
+<p>In a counterexample of minimum vertex count, every such cut obeys the following rules.</p>
+<ol>
+<li>Both sides have at least three contacts.</li>
+<li>If one side has exactly three contacts, none is an endpoint of the mark on that side. The other side then has at least four contacts.</li>
+<li>On the side with three contacts, look at its own weighted forest, ignoring the other side. Forcing its mark must strictly <strong>decrease</strong> the probability that the three contacts lie in a single tree.</li>
+</ol>
+<p>Forcing a mark means identifying its endpoints, discarding loops and keeping the remaining labels. The probability in the third rule compares two laws on the same side of the cut. In particular it asks for more than knowing how each pair of contacts behaves.</p>
+<h2 id="counting-the-vertices">Counting the vertices</h2>
+<p>The <a href="order.html#read-the-order-from-the-graph">determinant order</a> <em>j</em> counts groups separated by consecutive rank-one cuts. Suppose <em>j</em> ≥ 2. Each end group must contain at least four vertices. With only three, all three would be contacts and the mark would meet them. Each interior group needs at least three vertices. Two neighbouring interior groups cannot both have size three, since their common cut would have three contacts on each side.</p>
+<p>This gives a necessary size bound by summing the group sizes.</p>
+<blockquote>
+<p>n ≥ 8 + 3(j − 2) + ⌊(j − 2)/2⌋ = 1 + ⌊7j/2⌋.</p>
+</blockquote>
+<table>
+<thead>
+<tr>
+<th>j</th>
+<th>Order bound</th>
+<th>Bound for a smallest failure</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>2</td>
+<td>4</td>
+<td>8</td>
+</tr>
+<tr>
+<td>3</td>
+<td>6</td>
+<td>11</td>
+</tr>
+<tr>
+<td>4</td>
+<td>8</td>
+<td>15</td>
+</tr>
+<tr>
+<td>5</td>
+<td>10</td>
+<td>18</td>
+</tr>
+</tbody>
+</table>
+<p>These are lower bounds. They make no assertion that a failure exists. For <em>j</em> = 1 there is no intervening rank-one cut, so this counting argument has nothing to count.</p>
+<h2 id="why-the-smallest-graph-matters">Why the smallest graph matters</h2>
+<p>If KGW holds on every smaller graph, one can test a side after adding a small number of new vertices or contracting some of its contacts. With two contacts these comparisons suffice. With three contacts on each side one can condition on the internal forests, contract their trees, and count the ways to join them across the cut. The resulting comparison uses a graph with one fewer vertex.</p>
+<p>That last step is what excludes a three-against-three cut from a smallest failure. It does not settle every graph containing such a cut without a hypothesis on smaller comparisons.</p>
+<h2 id="a-remaining-test-with-three-contacts">A remaining test with three contacts</h2>
+<p><strong>Further derivation · Awaiting separate review</strong></p>
+<p>Normalize the three positive contact weights v₁, v₂, v₃ on one side to sum to one. Let T be the drop in the probability of connecting all three when the mark is forced. Let δᵢ be the gain in probability of connecting the other two. In a smallest failure the ordinary smaller comparisons make these gains nonnegative.</p>
+<p>The proposed refinement requires</p>
+<blockquote>
+<p>2T &gt; Σᵢ (1/vᵢ − 1) δᵢ.</p>
+</blockquote>
+<p>This is a way to look for an obstruction using a single actual graph. Choosing hypothetical pair and triple probabilities separately would miss the requirement that the same graph realize all of them.</p>
+<p><a href="records.html#c-1666">Cut records</a> · <a href="components.html">From components to currents</a> · <a href="campaigns.html">Campaigns</a></p></article></main>
+<footer><span>KGW · Public edition 2.2.0</span><a href="index.html#the-conjecture">Conjecture</a><a href="papers.html">Sources</a><a href="#main">Back to top ↑</a></footer>
+</body></html>

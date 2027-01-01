@@ -1,10 +1,10 @@
 # Results ledger
 
-[Browse all 1,656 claims](archive.html#claims) · [Earlier results](archive.html#earlier) · [Reader’s guide](guide.html)
+[Browse all 1,677 claims](archive.html#claims) · [Earlier results](archive.html#earlier) · [Reader’s guide](guide.html)
 
 How far does the evidence reach? These entries distinguish theorems for particular graphs, estimates for every graph and equivalent questions whose answers are still open.
 
-[Exact cases](#exact-cases) · [Bounds](#bounds) · [Connections](#connections) · [Large weights](#large-weights) · [Reduction](#reduction)
+[Exact cases](#exact-cases) · [Bounds](#bounds) · [Connections](#connections) · [Large weights](#large-weights) · [Reduction](#reduction) · [January notes](#january-notes)
 
 ## The sign test
 
@@ -200,3 +200,15 @@ Fix any integer *g* ≥ 3 and any unbounded set of positive common weights. The 
 The [large-weight theorem](#large-weights) lets the threshold depend on the graph. That dependence is exactly why the two results together leave KGW open.
 
 [Large fugacity · Theorem 1.3](https://hexagonmath.org/pdf/2612.02155v1#page=3) · [Proof in §6](https://hexagonmath.org/pdf/2612.02155v1#page=13)
+
+## January notes
+
+**1 January 2027 · Project results**
+
+[The determinant interpolation](order.md) has a positive first nonzero coefficient whenever the added labels share a cycle. On n vertices its order j is at most ⌊n/2⌋. This gives a sign near exponent zero. The ordinary forest model sits at exponent one.
+
+[The cut argument](cuts.md) applies directly at exponent one. A smallest strict failure with j ≥ 2 would require at least 1 + ⌊7j/2⌋ vertices. The case j = 1 remains unrestricted by this argument.
+
+[The variance theorem](components.md) bounds fluctuations of sums over forest components by twice the optimal mean squared error of a vertex fit. A second bound controls induced energies through fourth powers of cycle periods. The corresponding sign for two different scores is open.
+
+[All new records and review status](records.md) · [Exact calculation on six vertices](examples.md)

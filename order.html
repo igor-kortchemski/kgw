@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'self'; base-uri 'none'; form-action 'none'">
+<title>How many derivatives before the sign appears? · KGW</title>
+<link rel="stylesheet" href="site.css">
+</head><body>
+<a class="skip" href="#main">Skip to content</a>
+<header><a class="brand" href="index.html" aria-label="KGW home"><svg viewBox="0 0 42 36" aria-hidden="true"><path d="M5 30 14 7 28 20 38 6M28 20 33 31" fill="none" stroke="currentColor" stroke-width="2"/><g fill="currentColor"><circle cx="5" cy="30" r="3.6"/><circle cx="14" cy="7" r="4"/><circle cx="28" cy="20" r="4"/><circle cx="38" cy="6" r="3.6"/><circle cx="33" cy="31" r="3.6"/></g></svg>KGW</a><nav aria-label="Main"><a href="news.html">News</a><a href="results.html">Results</a><a href="approaches.html">Failed approaches</a><a href="campaigns.html" aria-current="page">Campaigns</a><a href="papers.html">Papers</a><a class="library" href="archive.html">Archive</a></nav></header>
+<main id="main" class="campaigns"><article class="campaign-table"><p class="eyebrow">Project notes · January 2027</p><h1 id="how-many-derivatives-before-the-sign-appears">How many derivatives before the sign appears?</h1>
+<p>On six vertices, changing just two weights can move the first nonzero term of a comparison from degree three to degree one. The graph looks the same. The change comes from the ranks of two small matrices.</p>
+<p class="byline"><strong>1 January 2027 · Project research note · Reviewed argument</strong></p>
+<h2 id="the-question-at-two-exponents">The question at two exponents</h2>
+<p>Start with any finite loopless weighted graph. Add a labelled edge <em>e</em> of weight <em>h</em> and a labelled edge <em>f</em> of weight <em>k</em>, both positive. The labels can be parallel. Write Z for the ordinary sum of forest weights. A superscript +e means that the new edge is available, so Z<sup>+e</sup> counts forests with or without it.</p>
+<p>Compare the four sums by taking a logarithm. In a family of sums Z<sub>θ</sub>, write</p>
+<blockquote>
+<p>D(θ) = log [ Z<sub>θ</sub><sup>+e</sup> Z<sub>θ</sub><sup>+f</sup> / (Z<sub>θ</sub> Z<sub>θ</sub><sup>+e+f</sup>) ].</p>
+</blockquote>
+<p>At <strong>θ = 0</strong> all four sums are one. At <strong>θ = 1</strong> they are the ordinary forest sums. Expanding the cross product at one gives <em>hk</em> times the <a href="results.html#the-sign-test">Rayleigh difference</a>. Thus KGW asks whether D(1) ≥ 0.</p>
+<h2 id="a-sharp-order-bound">A sharp order bound</h2>
+<p>If no simple cycle contains both added labels, D is identically zero throughout the range θ &gt; −½. Two parallel labels count as a cycle. Otherwise, on <em>n</em> vertices,</p>
+<blockquote>
+<p>D(θ) = c θ<sup>j</sup> + O(θ<sup>j+1</sup>), with c &gt; 0 and 1 ≤ j ≤ ⌊n/2⌋.</p>
+</blockquote>
+<p>In particular the sign is right for sufficiently small positive θ on every fixed input. The first derivative can vanish. The new result reaches the first nonzero derivative even when several earlier derivatives vanish.</p>
+<h2 id="read-the-order-from-the-graph">Read the order from the graph</h2>
+<p>Arrange the vertices in a row of nonempty groups. Put both ends of <em>e</em> in the first group and both ends of <em>f</em> in the last. One group is allowed. No edge may skip a group. For every neighbouring pair of groups form the matrix whose entries are the sums of the weights of edges between the corresponding vertices.</p>
+<p>Every one of these matrices must have <strong>rank one</strong>. Equivalently, it is nonzero and each row is a nonnegative multiple of a single common row. The largest possible number of groups is exactly <em>j</em>.</p>
+<p>A common cycle gives two disjoint routes across the groups. Each group therefore contains at least two vertices. This proves the size bound once the order formula is known. A chain of pairs with all four unit edges between successive pairs attains it.</p>
+<h2 id="six-vertices-three-orders">Six vertices, three orders</h2>
+<p>Use vertex pairs 01, 23 and 45, with a complete two-by-two set of links between successive pairs. Give the top links 02 and 24 weights <em>a</em> and <em>b</em>. All other links have weight one. Add the two marks 01 and 45 at weight one each.</p>
+<figure class="study"><figcaption>Change the weights, count the groups</figcaption><fieldset><legend>Weights on the top edges</legend><input type="radio" name="prices" id="v1" checked><label for="v1">All unit weights</label> <input type="radio" name="prices" id="v2"><label for="v2">Double 02</label> <input type="radio" name="prices" id="v3"><label for="v3">Double 02 and 24</label> <div class="variant show1"><svg viewBox="0 0 380 180" role="img" aria-label="Weights on the two upper links are 1 and 1. The maximum is 3 groups."><g class="round"><rect class="partition" x="14" y="12" width="72" height="156" rx="10"/><rect class="partition" x="154" y="12" width="72" height="156" rx="10"/><rect class="partition" x="294" y="12" width="72" height="156" rx="10"/><path class="ordinary" d="M50 46L190 46"/><path class="ordinary" d="M50 46L190 134"/><path class="ordinary" d="M50 134L190 46"/><path class="ordinary" d="M50 134L190 134"/><text x="120" y="36">1</text><path class="ordinary" d="M190 46L330 46"/><path class="ordinary" d="M190 46L330 134"/><path class="ordinary" d="M190 134L330 46"/><path class="ordinary" d="M190 134L330 134"/><text x="260" y="36">1</text><path class="edge-e" d="M50 46L50 134"/><path class="edge-f" d="M330 46L330 134"/><text x="33" y="94">e</text><text x="347" y="94">f</text><circle class="site" cx="50" cy="46" r="13"/><text x="50" y="51">0</text><circle class="site" cx="50" cy="134" r="13"/><text x="50" y="139">1</text><circle class="site" cx="190" cy="46" r="13"/><text x="190" y="51">2</text><circle class="site" cx="190" cy="134" r="13"/><text x="190" y="139">3</text><circle class="site" cx="330" cy="46" r="13"/><text x="330" y="51">4</text><circle class="site" cx="330" cy="134" r="13"/><text x="330" y="139">5</text></g></svg><p><strong>Order 3 · cubic</strong> · Both matrices have proportional rows. Each vertex pair forms its own group.</p></div><div class="variant show2"><svg viewBox="0 0 380 180" role="img" aria-label="Weights on the two upper links are 2 and 1. The maximum is 2 groups."><g class="round"><rect class="partition" x="14" y="12" width="212" height="156" rx="10"/><rect class="partition" x="294" y="12" width="72" height="156" rx="10"/><path class="heavy" d="M50 46L190 46"/><path class="ordinary" d="M50 46L190 134"/><path class="ordinary" d="M50 134L190 46"/><path class="ordinary" d="M50 134L190 134"/><text x="120" y="36">2</text><path class="ordinary" d="M190 46L330 46"/><path class="ordinary" d="M190 46L330 134"/><path class="ordinary" d="M190 134L330 46"/><path class="ordinary" d="M190 134L330 134"/><text x="260" y="36">1</text><path class="edge-e" d="M50 46L50 134"/><path class="edge-f" d="M330 46L330 134"/><text x="33" y="94">e</text><text x="347" y="94">f</text><circle class="site" cx="50" cy="46" r="13"/><text x="50" y="51">0</text><circle class="site" cx="50" cy="134" r="13"/><text x="50" y="139">1</text><circle class="site" cx="190" cy="46" r="13"/><text x="190" y="51">2</text><circle class="site" cx="190" cy="134" r="13"/><text x="190" y="139">3</text><circle class="site" cx="330" cy="46" r="13"/><text x="330" y="51">4</text><circle class="site" cx="330" cy="134" r="13"/><text x="330" y="139">5</text></g></svg><p><strong>Order 2 · quadratic</strong> · The first matrix has determinant one. Combine the first two pairs into one group.</p></div><div class="variant show3"><svg viewBox="0 0 380 180" role="img" aria-label="Weights on the two upper links are 2 and 2. The maximum is 1 groups."><g class="round"><rect class="partition" x="14" y="12" width="352" height="156" rx="10"/><path class="heavy" d="M50 46L190 46"/><path class="ordinary" d="M50 46L190 134"/><path class="ordinary" d="M50 134L190 46"/><path class="ordinary" d="M50 134L190 134"/><text x="120" y="36">2</text><path class="heavy" d="M190 46L330 46"/><path class="ordinary" d="M190 46L330 134"/><path class="ordinary" d="M190 134L330 46"/><path class="ordinary" d="M190 134L330 134"/><text x="260" y="36">2</text><path class="edge-e" d="M50 46L50 134"/><path class="edge-f" d="M330 46L330 134"/><text x="33" y="94">e</text><text x="347" y="94">f</text><circle class="site" cx="50" cy="46" r="13"/><text x="50" y="51">0</text><circle class="site" cx="50" cy="134" r="13"/><text x="50" y="139">1</text><circle class="site" cx="190" cy="46" r="13"/><text x="190" y="51">2</text><circle class="site" cx="190" cy="134" r="13"/><text x="190" y="139">3</text><circle class="site" cx="330" cy="46" r="13"/><text x="330" y="51">4</text><circle class="site" cx="330" cy="134" r="13"/><text x="330" y="139">5</text></g></svg><p><strong>Order 1 · linear</strong> · Neither matrix has proportional rows. The only possible group is the whole graph.</p></div></fieldset><p class="notes">Dashed boxes show the groups. Thick horizontal edges have weight two. The two vertical edges are the marks.</p></figure>
+<p><a href="examples.html#six-vertices">Explore the six-vertex calculation</a></p>
+<p>The column j counts the groups. Δ is the forest difference at θ = 1.</p>
+<table>
+<thead>
+<tr>
+<th>a</th>
+<th>b</th>
+<th>j</th>
+<th>First term</th>
+<th>Δ</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>cubic</td>
+<td>36</td>
+</tr>
+<tr>
+<td>2</td>
+<td>1</td>
+<td>2</td>
+<td>quadratic</td>
+<td>72</td>
+</tr>
+<tr>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>linear</td>
+<td>144</td>
+</tr>
+</tbody>
+</table>
+<p>For the first gap the rows are (<em>a</em>, 1) and (1, 1). Its determinant is <em>a</em> − 1. The second determinant is <em>b</em> − 1. Doubling a top weight breaks the corresponding rank-one cut. To check for other cuts, place vertices 2 and 3 on opposite sides. A row from the first marked pair reaches the middle vertex on the other side, while the middle vertex on its side also reaches the last pair. These rows are independent. So no extra rank-one cut appears.</p>
+<p>The last column comes from enumerating the forests at θ = 1. The Taylor coefficient describes behaviour near zero. <a href="examples.html">Reproduce the calculation</a>.</p>
+<h2 id="where-the-determinant-enters">Where the determinant enters</h2>
+<p>Let W be the symmetric matrix of aggregate edge weights, with zero diagonal. Let s be the sum of weights over unordered pairs. For x in real n-dimensional space write M = diag(x) − W. The precise interpolation for θ &gt; −½ is</p>
+<blockquote>
+<p>Z<sub>θ</sub>(W) = exp(s) (2π)<sup>−n/2</sup> ∫<sub>M positive definite</sub> det(M)<sup>θ−½</sup> exp(−Σ xᵢ/2) dx.</p>
+</blockquote>
+<p>The normalization uses the corresponding s after <strong>each</strong> addition. Eliminating one vertex by a Schur complement shows why the same integral gives both endpoint values. If the incident weights are wᵢ with total d, the eliminated diagonal y has density exp(d − (y + d²/y)/2) / √(2πy) for y &gt; 0. Elimination multiplies the remaining integrand by y<sup>θ</sup> and adds wᵢwⱼ/y to each remaining pair. At zero this iterates a probability integral. At one it gives the forest recursion.</p>
+<p>When the two marks have four distinct endpoints, the proof first studies the two-by-two matrix between the marked pairs after eliminating everything else. If its determinant is not identically zero, the linear coefficient is positive. In the exceptional common-cycle case a rank-one cut separates the marks. An integral across that cut combines the first nonzero terms from the two sides. Their orders add and the coefficient stays positive. Maximizing over the successive cuts gives the group rule above.</p>
+<h2 id="what-remains-open">What remains open</h2>
+<p>The interval of positivity may depend on all the weights. We have no argument that extends it to θ = 1. The <a href="campaigns.html#one-scale">large-weight theorem</a> changes a different parameter, multiplying all edge weights while keeping the forest model fixed.</p>
+<p><a href="cuts.html">What would a counterexample look like?</a> · <a href="records.html#c-1664">Research records</a> · <a href="campaigns.html">Campaigns</a></p></article></main>
+<footer><span>KGW · Public edition 2.2.0</span><a href="index.html#the-conjecture">Conjecture</a><a href="papers.html">Sources</a><a href="#main">Back to top ↑</a></footer>
+</body></html>

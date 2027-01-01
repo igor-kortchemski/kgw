@@ -1,10 +1,20 @@
 # Failed approaches
 
-[Browse all 1,099 failed approaches](archive.html#exclusions) · [Earlier results](archive.html#earlier) · [Reader’s guide](guide.html)
+[Browse all 1,113 failed approaches](archive.html#exclusions) · [Earlier results](archive.html#earlier) · [Reader’s guide](guide.html)
 
 A counterexample to a proposed proof can tell us exactly what a better argument needs to do. Each example here concerns a specific claim. The two-edge question remains open.
 
 [Increasing events](#increasing-events) · [Cycle squares](#cycle-squares) · [Leading terms](#leading-terms) · [Changing the model](#changing-the-model) · [Disjoint edges](#one-stability-construction-for-disjoint-edges)
+
+## January examples
+
+**1 January 2027 · Two limits of matrix arguments**
+
+A factor that works exactly on two vertices can fail on a weighted triangle. The [local fit discount](records.md#e-1102) gives a negative determinant at weights 1, 1, 2. The undiscounted question is open.
+
+On a complete six-vertex graph, [a pair of triangle currents](records.md#e-1103) gives the wrong sign if one drops a term that vanishes for diagonal tests. Restoring it gives equality. The example explains why extending the class of tests changes the calculation.
+
+[All fourteen January exclusions](records.md#exclusions) · [What the variance theorem controls](components.md)
 
 ## Increasing events
 

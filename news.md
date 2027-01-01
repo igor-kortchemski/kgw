@@ -2,6 +2,8 @@
 
 **Literature review · 30 December 2026**
 
+[Project update · 1 January 2027](campaigns.md#research-notes-for-1-january-2027) · [35 new records](records.md)
+
 The weighted conjecture remains open in the sources reviewed. The smallest general factor in this review is [1.011243021](#a-tighter-factor-for-every-graph). The target is 1.
 
 [Latest developments](#three-edges-give-a-theorem-four-give-a-reduction) · [Mid-December](#a-factor-of-76-over-75) · [Early December](#six-rows-with-column-weights) · [Earlier in 2026](#one-graph-two-different-signs)
